@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FIZZO Cola</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Bangers&family=Permanent+Marker&family=Poppins:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="hero" id="hero">
+  <div class="bubbles" id="bubbles" aria-hidden="true"></div>
+  <div class="fruit" id="fruit" aria-hidden="true"></div>
+  <div class="wrap">
+    <header class="top">
+      <a class="logo" href="#hero"><i></i>FIZZO</a>
+      <nav class="pill" aria-label="Main">
+        <a class="on" href="#hero">Home</a><a href="#lineup">Flavours</a><a href="#story">Story</a><a href="#order">Order</a><a href="#trade">Trade</a>
+      </nav>
+      <a class="btn solo" href="#trade">Become a stockist</a>
+    </header>
+    <div class="stage">
+      <div class="left">
+        <h1 class="big"><span class="mark" id="mark">Pop. Sip. Repeat</span><span class="brandw">Fizzo</span><br>on ice</h1>
+        <p class="desc" id="desc">Deep purple, loud red and a fizz you can hear across the street. FIZZO Cola is the cold drink for people who like their summer loud.</p>
+        <a class="btn" href="#order">Order now <span class="plus">+</span></a>
+        <div class="tag"><b>200</b><span>ml can, 250 / 500 ml PET, 2 L party pack<small>Concept brand for a site demo</small></span></div>
+      </div>
+      <div class="center">
+        <div class="glow"></div>
+        <div class="spin" id="spin"><div class="tilt" id="tilt">
+          <svg class="can" id="can" viewBox="0 0 200 420" role="img" aria-label="FIZZO Cola can">
+            <defs>
+              <linearGradient id="body" x1="0" x2="1"><stop class="cA" offset="0"/><stop class="cB" offset=".55"/><stop class="cA" offset="1"/></linearGradient>
+              <linearGradient id="metal" x1="0" x2="1"><stop offset="0" stop-color="#8a8a92"/><stop offset=".4" stop-color="#f4f4f8"/><stop offset="1" stop-color="#7a7a82"/></linearGradient>
+              <linearGradient id="spec" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".18" stop-color="#fff" stop-opacity=".45"/><stop offset=".3" stop-color="#fff" stop-opacity="0"/><stop offset=".85" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+              <clipPath id="clip"><path d="M26 40 Q26 30 40 28 L160 28 Q174 30 174 40 L180 70 L180 360 L170 388 Q168 398 150 398 L50 398 Q32 398 30 388 L20 360 L20 70 Z"/></clipPath>
+            </defs>
+            <path d="M26 40 Q26 30 40 28 L160 28 Q174 30 174 40 L180 70 L180 360 L170 388 Q168 398 150 398 L50 398 Q32 398 30 388 L20 360 L20 70 Z" fill="url(#body)"/>
+            <g clip-path="url(#clip)">
+              <path class="sw" d="M-10 330 Q60 250 110 190 Q150 140 215 100 L215 190 Q150 230 110 290 Q70 350 -10 420Z" opacity=".95"/>
+              <text x="100" y="190" text-anchor="middle" class="brandt" font-size="68" fill="#fff" transform="rotate(-18 100 190)" letter-spacing="3">FIZZO</text>
+              <text x="100" y="116" text-anchor="middle" font-size="11" fill="#fff" opacity=".85" letter-spacing="3">BUBBLES ON PURPOSE</text>
+              <text class="name" id="canname" x="100" y="338" text-anchor="middle" font-size="26" fill="#fff">Cola</text>
+              <text x="100" y="372" text-anchor="middle" font-size="9" fill="#fff" opacity=".8" letter-spacing="2">200 ML</text>
+              <rect x="0" y="0" width="200" height="420" fill="url(#spec)"/>
+            </g>
+            <path d="M26 40 Q26 30 40 28 L160 28 Q174 30 174 40 L168 52 L32 52Z" fill="url(#metal)"/>
+            <ellipse cx="100" cy="30" rx="62" ry="8" fill="url(#metal)"/>
+            <ellipse cx="100" cy="30" rx="44" ry="5" fill="#2a2a30"/>
+            <ellipse cx="108" cy="29" rx="14" ry="3" fill="#cfcfd6"/>
+            <path d="M32 390 Q100 410 168 390 L170 388 Q168 398 150 398 L50 398 Q32 398 30 388Z" fill="url(#metal)" opacity=".85"/>
+          </svg>
+        </div></div>
+      </div>
+      <div class="right">
+        <div>
+          <div class="cards" id="cards" role="group" aria-label="Choose a flavour"></div>
+          <div class="arrows" style="justify-content:flex-end;margin-top:1.2rem"><button id="prev" aria-label="Previous flavour">←</button><button id="next" aria-label="Next flavour">→</button></div>
+        </div>
+        <h2 class="big"><span class="mark" id="mark2">Pop it</span>Loud<br>& clear</h2>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="s" id="lineup"><div class="wrap">
+  <div class="eyebrow">The lineup</div>
+  <h2 class="t">Four flavours, every size</h2>
+  <div class="lineup" id="lineupGrid"></div>
+</div></section>
+
+<section class="s" id="story" style="background:var(--ground2)"><div class="wrap">
+  <div class="eyebrow">Brand story</div>
+  <h2 class="t">Old fizz, new attitude</h2>
+  <div class="tl">
+    <div><span class="eyebrow">1974</span><b>First bottle</b><p>A local bottling line, a glass bottle and a cola nobody forgot.</p></div>
+    <div><span class="eyebrow">1985</span><b>Every corner shop</b><p>Painted walls and ice boxes made FIZZO the summer default.</p></div>
+    <div><span class="eyebrow">2000s</span><b>The quiet years</b><p>Shelves changed. The red swoosh stayed in people's memory.</p></div>
+    <div><span class="eyebrow">Now</span><b>Relaunch</b><p>Cans, PET, party packs and an energy drink, built for the next 50 years.</p></div>
+  </div>
+  <p class="note">FIZZO is a fictional brand created for this website concept. The story above is invented.</p>
+</div></section>
+
+<section class="s" id="order"><div class="wrap">
+  <div class="eyebrow">Where to buy</div>
+  <h2 class="t">Cold in ten minutes</h2>
+  <div class="shops">
+    <a class="shop" href="https://www.blinkit.com" target="_blank" rel="noopener"><span>Blinkit<small>Quick delivery</small></span>→</a>
+    <a class="shop" href="https://www.zeptonow.com" target="_blank" rel="noopener"><span>Zepto<small>Quick delivery</small></span>→</a>
+    <a class="shop" href="https://www.bigbasket.com" target="_blank" rel="noopener"><span>BigBasket<small>Scheduled slots</small></span>→</a>
+    <a class="shop" href="https://www.jiomart.com" target="_blank" rel="noopener"><span>JioMart<small>Bulk and party packs</small></span>→</a>
+  </div>
+  <p class="note">Concept page: these buttons open each platform's home page. FIZZO is not listed there.</p>
+</div></section>
+
+<section class="s" id="trade" style="background:var(--ground2)"><div class="wrap b2b">
+  <div>
+    <div class="eyebrow">Retailers and wholesalers</div>
+    <h2 class="t">Stock FIZZO in your city</h2>
+    <p class="desc" style="margin-top:1.2rem;color:var(--muted)">Tell us your shop, your area and the volume you move. A regional manager replies with margins, cooler support and delivery days.</p>
+  </div>
+  <form id="tradeForm">
+    <label>Name<input id="nm" required autocomplete="name"></label>
+    <label>Phone<input id="ph" required inputmode="tel" autocomplete="tel"></label>
+    <label>Business name<input id="bz" required></label>
+    <label>City and pincode<input id="ct" required></label>
+    <label class="full">You are a<select id="ty"><option>Retailer / kirana</option><option>Wholesaler</option><option>Restaurant or cafe</option><option>Regional distributor</option></select></label>
+    <label class="full">Monthly volume and notes<textarea id="nt" rows="3" placeholder="e.g. 40 cases a month, 2 coolers needed"></textarea></label>
+    <button type="submit">Send enquiry</button>
+    <div id="ok" role="status" hidden>Demo form only: nothing was sent. On a live site this would reach the trade team.</div>
+  </form>
+</div></section>
+
+<footer><div class="wrap"><span>FIZZO Cola, a fictional brand for a website concept.</span><span>Drink cold. Recycle the can.</span></div></footer>
+<script src="script.js"></script>
+</body>
+</html>
